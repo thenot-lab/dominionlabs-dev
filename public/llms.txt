@@ -16,7 +16,7 @@ No subscriptions, no retainers.
   the deploy config that was never applied, the planning documents that aged into
   fiction. Deliverable: a findings list (signal / ground / why it mattered) where every
   item is verifiable by the buyer's own engineers in minutes. Delivery within three
-  business days of access being confirmed. Payment via Stripe, merchant DOMINION LABS.
+  business days of access being confirmed. Nothing to pay now; ask by email.
 - Security & code audit — deeper scope, quoted. Threat-model, adversarial review,
   written report with remediation code. Precedent: caught a live authenticated RCE in
   a production codebase.
